@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | AFROGENIE</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="DATA/logo.jpg" alt="AFROGENIE" />
+      </a>
+      <div class="nav-burger" id="nav-burger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="projet.html" class="nav-link">Projets</a></li>
+        <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== SECTION CONTACT ===== -->
+  <section class="contact-section">
+    <div class="container">
+      <h1>Contactez-nous</h1>
+      <p>Une question, un projet ou une collaboration ? Écrivez-nous, nous serons ravis d’échanger avec vous !</p>
+
+      <div class="grid-2 contact-grid">
+        <!-- FORMULAIRE -->
+        <form class="contact-form">
+          <label for="name">Nom complet</label>
+          <input type="text" id="name" name="name" placeholder="Votre nom" required>
+
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+
+          <button type="submit" class="btn-primary">Envoyer</button>
+        </form>
+
+        <!-- INFOS -->
+        <div class="contact-info">
+          <h3>Nos coordonnées</h3>
+          <p><strong>Adresse :</strong> Abidjan, Côte d’Ivoire</p>
+          <p><strong>Email :</strong> contact@afrogenie.com</p>
+          <p><strong>Téléphone :</strong> +225 07 00 00 00 00</p>
+
+          <div class="social">
+            <a href="#"><img src="DATA/facebook.jpg" alt="Facebook"></a>
+            <a href="#"><img src="DATA/Instagram.jpg" alt="Instagram"></a>
+            <a href="#"><img src="DATA/twitter.jpg" alt="Twitter"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <img src="DATA/logo.jpg" alt="AFROGENIE" class="logo-footer" />
+      <p>© 2025 AFROGENIE — Tous droits réservés.</p>
+      <div class="footer-bottom">
+        <p>Conçu avec passion par l’équipe AFROGENIE.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPT MENU ===== -->
+  <script>
+    const burger = document.getElementById('nav-burger');
+    const menu = document.getElementById('nav-menu');
+    burger.addEventListener('click', () => menu.classList.toggle('active'));
+  </script>
+</body>
+</html>

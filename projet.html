@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Projets - AFROGENIE</title>
+  <link rel="stylesheet" href="projet.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="DATA/logo.jpg" alt="AFROGENIE">
+      </a>
+
+      <div class="nav-burger" id="nav-burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="projet.html" class="nav-link active">Projets</a></li>
+        <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== SECTION HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Nos Projets</h1>
+      <p>Découvrez quelques réalisations signées <strong>AFROGENIE</strong> — entre innovation, design et excellence.</p>
+    </div>
+  </section>
+
+  <!-- ===== SECTION PROJETS ===== -->
+  <section class="projects">
+    <div class="container">
+
+      <div class="project-card">
+        <img src="DATA/foodly.jpeg" alt="Projet 1">
+        <div class="project-info">
+          <h3>Application mobile Foodly</h3>
+          <p>Une application de commande de repas en ligne conçue pour simplifier la vie des utilisateurs tout en soutenant les restaurants locaux.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="DATA/Afroshop.jpeg" alt="Projet 2">
+        <div class="project-info">
+          <h3>Site web E-commerce AfroShop</h3>
+          <p>Un site élégant et sécurisé dédié à la vente de produits africains authentiques — design moderne et responsive.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="DATA/ENGIE.jpeg" alt="Projet 3">
+        <div class="project-info">
+          <h3>Plateforme Éducative EduGénie</h3>
+          <p>Un espace numérique d’apprentissage interactif, créé pour aider les jeunes à développer leurs compétences digitales.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 AFROGENIE — Tous droits réservés | Inspirer, Créer, Transformer</p>
+  </footer>
+
+  <script>
+    // Menu Burger
+    const burger = document.getElementById('nav-burger');
+    const menu = document.getElementById('nav-menu');
+    burger.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
