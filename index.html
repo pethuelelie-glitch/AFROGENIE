@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0a9396">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self';">
   <title>AFROGENIE - African Technology Innovation</title>
-  <meta name="description" content="AFROGENIE : développement web, mobile et solutions tech innovantes Made in Africa.">
+  <meta name="description" content="AFROGENIE : développement web, mobile, IoT, data et solutions tech innovantes Made in Africa.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AFROGENIE - African Technology Innovation">
   <meta property="og:description" content="Développement web, mobile, IoT & data, formations tech : l'innovation africaine au service de vos projets.">
@@ -20,9 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="styles.css" as="style">
   <link rel="preload" href="DATA/Carousel (1).jpg" as="image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="prefetch" href="services.html">
   <link rel="prefetch" href="contact.html">
@@ -79,80 +77,76 @@
       <button class="carousel-prev" id="prev" type="button" aria-label="Slide précédent">&#10094;</button>
       <button class="carousel-next" id="next" type="button" aria-label="Slide suivant">&#10095;</button>
     </div>
-
   </section>
 
   <!-- CHIFFRES -->
-  <section class="chiffres container" aria-label="Chiffres clés AFROGENIE">
-  <div class="chiffre">
-    <span data-number="505900" data-decimal="false">0</span>
-    <p>Projets livrés</p>
-  </div>
-  <div class="chiffre">
-    <span data-number="500000" data-decimal="false">0</span>
-    <p>Clients actifs</p>
-  </div>
-  <div class="chiffre">
-    <span data-number="99.99" data-decimal="true">0</span>%
-    <p>Satisfaction</p>
-  </div>
-</section>
-
-
-<br>
+  <section class="chiffres container reveal" aria-label="Chiffres clés AFROGENIE">
+    <div class="chiffre">
+      <span data-number="505" data-decimal="false">0</span>
+      <p>Projets livrés</p>
+    </div>
+    <div class="chiffre">
+      <span data-number="500000" data-decimal="false">0</span>
+      <p>Clients actifs</p>
+    </div>
+    <div class="chiffre">
+      <span data-number="99.99" data-decimal="true">0</span>
+      <p>% Satisfaction</p>
+    </div>
+  </section>
 
   <!-- SERVICES -->
-  <section class="services container" aria-label="Nos services">
+  <section class="services container reveal" aria-label="Nos services">
     <h2>Nos services</h2>
     <div class="grid-3">
-      <div class="card">
+      <div class="card reveal">
         <img src="DATA/I1.jpg" alt="Développement web" loading="lazy" decoding="async">
         <h3>Développement web</h3>
-        <p>Sites vitrine, e-commerce, applications sur-mesure.</p>
+        <p>Sites vitrine, e-commerce, applications sur-mesure pour votre entreprise.</p>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <img src="DATA/I2.jpg" alt="Applications mobiles" loading="lazy" decoding="async">
         <h3>Apps mobiles</h3>
-        <p>iOS & Android, React Native, Flutter.</p>
+        <p>Développement iOS & Android avec React Native et Flutter pour des performances optimales.</p>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <img src="DATA/I3.jpeg" alt="IoT et data" loading="lazy" decoding="async">
         <h3>IoT & data</h3>
-        <p>Capteurs, tableaux de bord, analyse temps réel.</p>
+        <p>Capteurs, tableaux de bord et analyse en temps réel de vos données métiers.</p>
       </div>
     </div>
   </section>
-  <br>
 
   <!-- À PROPOS RAPIDE -->
-  <section class="a-propos-rapide container" aria-label="Pourquoi nous choisir">
+  <section class="a-propos-rapide container reveal" aria-label="Pourquoi nous choisir">
     <h2>Pourquoi AFROGENIE ?</h2>
-    <p>Parce que nous croyons que l’Afrique a le génie pour transformer le monde. Notre équipe combine expertise technique, design d’exception et compréhension des réalités locales.</p>
-    <a href="a-propos.html" class="btn-secondary">En savoir plus</a>
+    <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem; font-size: 1.15rem;">Parce que nous croyons que l’Afrique a le génie pour transformer le monde. Notre équipe combine expertise technique, design d’exception et compréhension approfondie des réalités locales.</p>
+    <div style="text-align: center;">
+      <a href="a-propos.html" class="btn-secondary">Découvrir notre histoire</a>
+    </div>
   </section>
-  <br>
 
   <!-- TÉMOIGNAGES -->
-  <section class="temoignages container" aria-label="Témoignages clients">
+  <section class="temoignages container reveal" aria-label="Témoignages clients">
     <h2>Ils nous font confiance</h2>
     <div class="grid-2">
-      <blockquote>
-        <p>“Livraison rapide, code propre, équipe à l’écoute.”</p>
+      <blockquote class="reveal">
+        <p>“Livraison rapide, code extrêmement propre et équipe à l’écoute de nos besoins métiers.”</p>
         <cite>— Aminata D., CEO GreenFintech</cite>
       </blockquote>
-      <blockquote>
-        <p>“Formation React très complète, nos développeurs sont opérationnels.”</p>
+      <blockquote class="reveal">
+        <p>“Formation React très complète, nos développeurs sont opérationnels sur nos nouveaux projets.”</p>
         <cite>— Karim T., CTO AgriData</cite>
       </blockquote>
     </div>
   </section>
-<br><br>
+
   <!-- CTA FINALE -->
-  <section class="cta-finale" aria-label="Prise de contact">
+  <section class="cta-finale reveal" aria-label="Prise de contact">
     <div class="container">
       <h2>Prêt à booster votre projet ?</h2>
-      <p>Parlons-en autour d’un café virtuel.</p>
-      <a href="contact.html" class="btn-primary">Contactez-nous</a>
+      <p>Parlons-en autour d’un café virtuel ou dans nos locaux.</p>
+      <a href="contact.html" class="btn-primary">Contactez-nous aujourd'hui</a>
     </div>
   </section>
   </main>
@@ -183,9 +177,9 @@
       <div>
         <h4>Suivez-nous</h4>
         <div class="social">
-          <a href="#" aria-label="Profil LinkedIn AFROGENIE"><span class="sr-only">LinkedIn</span>in</a>
-          <a href="#" aria-label="Compte Twitter AFROGENIE"><span class="sr-only">Twitter</span>tw</a>
-          <a href="#" aria-label="GitHub AFROGENIE"><span class="sr-only">GitHub</span>gh</a>
+          <a href="#" aria-label="Profil LinkedIn AFROGENIE">in</a>
+          <a href="#" aria-label="Compte Twitter AFROGENIE">tw</a>
+          <a href="#" aria-label="GitHub AFROGENIE">gh</a>
         </div>
       </div>
     </div>

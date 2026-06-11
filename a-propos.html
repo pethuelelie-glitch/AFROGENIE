@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez l'histoire, la mission et l'équipe d'AFROGENIE, une initiative dédiée à l'innovation technologique africaine.">
   <title>À propos | AFROGENIE</title>
   <link rel="stylesheet" href="a-propos.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -15,7 +15,7 @@
       <a href="index.html" class="nav-logo">
         <img src="DATA/logo.jpg" alt="AFROGENIE" />
       </a>
-      <div class="nav-burger" id="nav-burger">
+      <div class="nav-burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" role="button" tabindex="0">
         <span></span><span></span><span></span>
       </div>
       <ul class="nav-menu" id="nav-menu">
@@ -30,7 +30,7 @@
 
   <!-- ===== HERO ===== -->
   <section class="about-hero">
-    <div class="container">
+    <div class="container reveal">
       <h1>À propos de <span>AFROGENIE</span></h1>
       <p>AFROGENIE est une initiative dédiée à la valorisation du génie africain à travers la technologie, l’innovation et la créativité numérique.</p>
     </div>
@@ -39,7 +39,7 @@
   <!-- ===== HISTOIRE ===== -->
   <section class="about-story">
     <div class="container grid-2">
-      <div class="about-text">
+      <div class="about-text reveal">
         <h2>Notre histoire</h2>
         <p>
           Fondée par de jeunes talents africains, AFROGENIE est née de la volonté de mettre en avant l’ingéniosité du continent. 
@@ -49,7 +49,7 @@
           Aujourd’hui, nous collaborons avec des startups, des entreprises et des institutions pour bâtir un écosystème digital fort et durable.
         </p>
       </div>
-      <div class="about-img">
+      <div class="about-img reveal">
         <img src="DATA/equipe.jpg" alt="Équipe AFROGENIE">
       </div>
     </div>
@@ -58,19 +58,19 @@
   <!-- ===== MISSION / VISION / VALEURS ===== -->
   <section class="about-mission">
     <div class="container">
-      <h2>Notre mission, notre vision et nos valeurs</h2>
+      <h2 class="reveal">Notre mission, notre vision et nos valeurs</h2>
       <div class="grid-3 mission-cards">
-        <div class="card">
+        <div class="card reveal">
           <img src="DATA/mission.jpg" alt="">
           <h3>Mission</h3>
           <p>Offrir des solutions digitales innovantes qui stimulent la croissance et renforcent l’indépendance technologique de l’Afrique.</p>
         </div>
-        <div class="card">
+        <div class="card reveal">
           <img src="DATA/vision.jpeg" alt="">
           <h3>Vision</h3>
           <p>Faire de l’Afrique un centre de créativité numérique mondial, reconnu pour son excellence et son originalité.</p>
         </div>
-        <div class="card">
+        <div class="card reveal">
           <img src="DATA/Valeur.webp" alt="">
           <h3>Valeurs</h3>
           <p>Innovation, Excellence, Passion, et Engagement envers le développement africain.</p>
@@ -82,19 +82,19 @@
   <!-- ===== ÉQUIPE ===== -->
   <section class="about-team">
     <div class="container">
-      <h2>Notre équipe</h2>
+      <h2 class="reveal">Notre équipe</h2>
       <div class="grid-3 team-grid">
-        <div class="team-member">
+        <div class="team-member reveal">
           <img src="DATA/H3.jpeg" alt="Elie Ehoussou">
           <h3>Elie Ehoussou</h3>
           <p>Fondateur & Développeur Web</p>
         </div>
-        <div class="team-member">
+        <div class="team-member reveal">
           <img src="DATA/H2.jpeg" alt="Membre">
           <h3>Phanuel Ehoussou</h3>
           <p>Designer UX/UI</p>
         </div>
-        <div class="team-member">
+        <div class="team-member reveal">
           <img src="DATA/H1.jpeg" alt="Membre">
           <h3>TONTON EBONY</h3>
           <p>Chef de projet digital</p>
@@ -114,11 +114,7 @@
     </div>
   </footer>
 
-  <script>
-    const burger = document.getElementById('nav-burger');
-    const menu = document.getElementById('nav-menu');
-    burger.addEventListener('click', () => menu.classList.toggle('active'));
-  </script>
+  <script src="main.js"></script>
 
 </body>
 </html>

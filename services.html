@@ -6,7 +6,6 @@
   <title>Services | AFROGENIE</title>
   <meta name="description" content="Développement web, mobile, IoT & formations tech Made in Africa.">
   <link rel="stylesheet" href="services.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -16,7 +15,7 @@
       <a href="index.html" class="nav-logo">
         <img src="DATA/logo.jpg" alt="AFROGENIE">
       </a>
-      <div class="nav-burger" id="nav-burger">
+      <div class="nav-burger" id="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false" role="button" tabindex="0">
         <span></span><span></span><span></span>
       </div>
       <ul class="nav-menu" id="nav-menu">
@@ -31,7 +30,7 @@
 
   <!-- ===== HERO ===== -->
   <section class="services-hero">
-    <div class="container">
+    <div class="container reveal">
       <h1>Nos services</h1>
       <p>Du concept au lancement, nous transformons vos idées en solutions numériques performantes et durables.</p>
     </div>
@@ -39,7 +38,7 @@
 
   <!-- ===== LISTE DES SERVICES ===== -->
   <section class="services-list container">
-    <article class="service" id="web">
+    <article class="service reveal" id="web">
       <div class="service-img">
         <img src="DATA/I1.jpg" alt="Développement web">
       </div>
@@ -56,7 +55,7 @@
       </div>
     </article>
 
-    <article class="service" id="mobile">
+    <article class="service reveal" id="mobile">
       <div class="service-img">
         <img src="DATA/I2.jpg" alt="Apps mobiles">
       </div>
@@ -73,7 +72,7 @@
       </div>
     </article>
 
-    <article class="service" id="iot">
+    <article class="service reveal" id="iot">
       <div class="service-img">
         <img src="DATA/I3.jpeg" alt="IoT & Data">
       </div>
@@ -94,29 +93,29 @@
   <!-- ===== FORMATIONS ===== -->
   <section class="formations">
     <div class="container">
-      <h2>Formations tech</h2>
-      <p>Bootcamps et ateliers pour vos équipes ou jeunes talents.</p>
+      <h2 class="reveal">Formations tech</h2>
+      <p class="reveal">Bootcamps et ateliers pour vos équipes ou jeunes talents.</p>
       <div class="grid-3">
-        <div class="card">
+        <div class="card reveal">
           <h3>React & Node</h3>
           <p>2 semaines, projet concret, mentorat quotidien.</p>
         </div>
-        <div class="card">
+        <div class="card reveal">
           <h3>Flutter Mobile</h3>
           <p>2 semaines, 1 app publiée sur les stores.</p>
         </div>
-        <div class="card">
+        <div class="card reveal">
           <h3>IoT & Cloud</h3>
           <p>Capteurs, MQTT, Node-RED, Grafana.</p>
         </div>
       </div>
-      <a href="contact.html" class="btn-secondary">Organiser une session</a>
+      <a href="contact.html" class="btn-secondary reveal">Organiser une session</a>
     </div>
   </section>
 
   <!-- ===== CTA ===== -->
   <section class="cta-finale">
-    <div class="container">
+    <div class="container reveal">
       <h2>Prêt à lancer votre projet ?</h2>
       <p>Contactez-nous pour un audit gratuit ou un devis sur-mesure.</p>
       <a href="contact.html" class="btn-primary">Contactez-nous</a>
@@ -142,7 +141,7 @@
         <h4>Société</h4>
         <ul>
           <li><a href="a-propos.html">À propos</a></li>
-          <li><a href="projets.html">Projets</a></li>
+          <li><a href="projet.html">Projets</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -160,6 +159,6 @@
     </div>
   </footer>
 
-  <script src="js/navbar.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
